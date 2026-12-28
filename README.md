@@ -2,6 +2,8 @@
 
 A single-page agency portfolio built with React, TypeScript and Vite.
 
+Source repository: [Sanjaycode21/Zockle-website](https://github.com/Sanjaycode21/Zockle-website).
+
 Run `npm ci` and `npm run dev` for development. Run `npm run build` to type-check and build the static site in `dist/`, then `npm run preview` to serve that build.
 
 The original glass logo lives in `public/zockle.png`. The hero uses it as the front texture of a single mesh in `src/glass.ts`. It shows a still version when reduced motion is enabled or WebGL 2 is unavailable. The one-color trace in `public/z.svg` serves as the small navigation mark and favicon. Both fonts are served locally. Their licenses are in `public/`.
