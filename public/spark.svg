@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-72 -72 144 144">
+<defs>
+ <linearGradient id="edge" x1="0" y1="0" x2=".46" y2="1">
+  <stop stop-color="white"/><stop offset=".24" stop-color="#14b6fa"/><stop offset=".39" stop-color="#03416b"/><stop offset=".68" stop-color="#0086bb"/><stop offset=".92" stop-color="#002844"/><stop offset="1" stop-color="#62deff"/>
+ </linearGradient>
+ <linearGradient id="face" x1=".15" y1=".05" x2=".8" y2="1">
+  <stop stop-color="#004771"/><stop offset=".22" stop-color="#2ebbf6"/><stop offset=".33" stop-color="#d0f6ff"/><stop offset=".43" stop-color="#66bcf1"/><stop offset=".56" stop-color="#0584bf"/><stop offset=".71" stop-color="#064478"/><stop offset=".94" stop-color="#6edbff"/>
+ </linearGradient>
+ <linearGradient id="silver" x1="0" y1=".5" x2="1" y2=".5">
+  <stop stop-color="#283d5d"/><stop offset=".1" stop-color="white"/><stop offset=".28" stop-color="#4e7996"/><stop offset=".44" stop-color="white"/><stop offset=".61" stop-color="#3c648e"/><stop offset=".9" stop-color="#fafcff"/><stop offset="1" stop-color="#2e4259"/>
+ </linearGradient>
+ <path id="star" d="M-5-58Q0-72 5-58C13-16 16-12 55-5Q70 0 55 5C17 12 12 16 5 58Q0 72-5 58C-12 16-17 12-55 5Q-70 0-55-5C-16-12-13-16-5-58"/>
+</defs>
+<g transform="rotate(-26)" fill="none" stroke="url(#silver)" stroke-width="3"><path d="M-70 0A70 15 0 0 1 70 0"/></g>
+<g transform="rotate(12)">
+ <use href="#star" transform="translate(1 4)" fill="url(#edge)" stroke="#064067" stroke-width="2"/>
+ <use href="#star" fill="url(#face)" stroke="url(#edge)" stroke-width="3"/>
+ <use href="#star" transform="scale(.93)" stroke="#fff" fill="none" stroke-width="1.2"/>
+ <path d="M-2-55Q1-64 3-51Q6-12 20-10Q0-14-2-55M-51-1Q-21-5-11-16Q-21-1-51-1" fill="#fff"/>
+</g>
+<g transform="rotate(-26)" fill="none"><path d="M-70 0A70 15 0 0 0 70 0" stroke="#143d58" stroke-width="3"/><path d="M-70 -1A70 15 0 0 0 70 -1" stroke="url(#silver)" stroke-width="2.4"/></g>
+</svg>
